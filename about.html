@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About me</title>
+    <link rel="shortcut icon" href="Img/Portfolio.jpeg" type="image/x-icon">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+    /* Navbar */
+  /* Navbar default (hidden) */
+.custom-navbar {
+    background: transparent;
+    transform: translateY(-100%);
+    transition: all 0.4s ease-in-out;
+}
+
+/* Navbar after scroll */
+.custom-navbar.scrolled {
+    background: #0d6efd;
+    transform: translateY(0);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Navbar links */
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #dbe7ff !important;
+}
+
+
+    /* About */
+    .about-section {
+        padding: 100px 0;
+        background: #fff;
+    }
+
+    .about-img {
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        border: 6px solid #0d6efd;
+        transition: transform 0.4s ease;
+    }
+
+    .about-img:hover {
+        transform: scale(1.05);
+    }
+
+    /* Details */
+    .details-section {
+        padding: 80px 0;
+        background: #f8f9fa;
+    }
+
+    .detail-card {
+        border: none;
+        border-radius: 15px;
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .detail-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Scroll Animation */
+    .fade-up {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 0.8s ease;
+    }
+
+    .fade-up.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+</style>
+</head>
+<body>
+  
+
+<!-- Navbar -->
+<nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container">
+        <a class="navbar-brand text-white" href="#home">Portfolio</a>
+
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<section id="about" class="about-section">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>About Me</h2>
+            <p class="text-muted">Know more about me</p>
+        </div>
+
+        <div class="row align-items-center gy-4">
+            <div class="col-md-5 text-center fade-up">
+                <img src="Img/Tanbir.jpg" class="about-img" alt="Tanbir">
+            </div>
+
+            <div class="col-md-7 fade-up">
+                <h4>Hello! I'm <span class="text-primary">Tanbirul Islam</span></h4>
+                <p>
+                    I am a passionate <strong>Web Developer & Programmer</strong> from Bangladesh.
+                    I build modern, responsive websites using
+                    <strong>HTML, CSS, Bootstrap & JavaScript</strong>.
+                </p>
+                <p>
+                    Currently studying <strong>Diploma in Computer Science & Technology (CST)</strong>
+                    and improving my skills in <strong>Web Development & Python.</strong>.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Details Cards Section -->
+<section id="details" class="details-section">
+    <div class="container d-flex">
+        <div class="row g-4">
+            <!-- SSC -->
+            <div class="col-md-4 fade-up">
+                <div class="card detail-card">
+                    <img src="Img/ssc exam.jpeg" class="card-img-top">
+                    <div class="card-body d-flex">
+                        <h5>SSC Background</h5>
+                        <p>Completed SSC with focus on science & technology fundamentals.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diploma -->
+            <div class="col-md-4 fade-up">
+                <div class="card detail-card">
+                    <img src="Img/download.jpeg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Diploma in Engineering</h5>
+                        <p>Currently studying Diploma in CST, learning software & web technologies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Web Development -->
+            <div class="col-md-4 fade-up">
+                <div class="card detail-card">
+                    <img src="Img/Front end developer.jpeg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Web Development</h5>
+                        <p>Frontend developer with strong skills in modern UI & animations.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-up">
+                <div class="card detail-card">
+                    <img src="Img/Front end developer.jpeg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Python Developer</h5>
+                        <p>Python developer with strong skills With django.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-up">
+                <div class="card detail-card">
+                    <img src="Img/Front end developer.jpeg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Web Development</h5>
+                        <p>Frontend developer with strong skills in modern UI & animations.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-up">
+                <div class="card detail-card">
+                    <img src="Img/Grafix.jpeg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Web Development</h5>
+                        <p>Frontend developer with strong skills in modern UI & animations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<script>
+    const navbar = document.getElementById("mainNavbar");
+    const fadeElements = document.querySelectorAll(".fade-up");
+
+    window.addEventListener("scroll", () => {
+        // Navbar show/hide
+        if (window.scrollY > 100) {
+            navbar.classList.add("scrolled");
+        } else {
+            navbar.classList.remove("scrolled");
+        }
+
+        // Fade animation
+        fadeElements.forEach(el => {
+            const pos = el.getBoundingClientRect().top;
+            if (pos < window.innerHeight - 100) {
+                el.classList.add("show");
+            }
+        });
+    });
+</script>
+    
+</body>
+</html>

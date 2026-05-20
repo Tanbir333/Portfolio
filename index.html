@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY Portfolio File</title>
+    <link rel="shortcut icon" href="Img/Portfolio.jpeg" type="image/x-icon">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f8f9fa;
+            scroll-behavior: smooth;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-weight: 700;
+        }
+
+        /* ================= NAVBAR ================= */
+        .navbar {
+            transition: all 0.4s ease;
+            padding: 15px 0;
+        }
+
+        .navbar.scrolled {
+            background: #111 !important;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: whitesmoke !important;
+        }
+
+        .nav-link {
+            color: whitesmoke !important;
+            margin-left: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #0d6efd !important;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0d6efd, #6610f2);
+            color: white;
+            padding: 120px 0;
+        }
+
+        .hero img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+        }
+
+        /* ================= ANIMATION ================= */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-up.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .progress {
+            height: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: whitesmoke;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .fade-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+
+        .fade-up.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Projects Section */
+        .project-card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            height: 100%;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Smooth carousel animation */
+        .carousel-item {
+            transition: transform 0.8s ease-in-out;
+        }
+
+        ul>li>a {
+            color: #ffffff;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        ul>li>a:hover {
+            color: gold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Portfolio</a>
+
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero text-center">
+        <div class="container fade-up">
+            <img src="Img/Tanbir.jpg" alt="Profile">
+            <h1 class="mt-4">Tanbirul Islam</h1>
+            <p class="text-danger">Web Developer | Programmer</p>
+            <p>
+                <i class="bi bi-envelope"></i> mdtanbirulislam86@gmail.com|
+                <i class="bi bi-geo-alt"></i> Bangladesh
+            </p>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8 fade-up text-center">
+                    <p>
+                        I am a passionate developer focused on building responsive, modern
+                        and user-friendly web applications using HTML, CSS, Bootstrap JavaScript and video Editing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="education" class="bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Education</h2>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- SSC -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card p-4 text-center h-100">
+                        <h5>Secondary School Certificate (SSC)</h5>
+                        <p>Science Group</p>
+                        <span>2019 – 2023</span>
+                    </div>
+                </div>
+
+                <!-- Diploma -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card p-4 text-center h-100">
+                        <h5>Diploma in Engineering</h5>
+                        <p>Computer Science & Technology (CST)</p>
+                        <span>2024 – 2028</span>
+                    </div>
+                </div>
+
+                <!-- BSc -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card p-4 text-center h-100">
+                        <h5>Bachelor of Science (BSc)</h5>
+                        <p>Computer Science & Engineering</p>
+                        <span>2028-2032</span>
+                    </div>
+                </div>
+
+                <!-- MSc -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card p-4 text-center h-100">
+                        <h5>Master of Science (MSc)</h5>
+                        <p>Computer Science</p>
+                        <span>2032-2034</span>
+                    </div>
+                </div>
+
+                <!-- Course -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card p-4 text-center h-100">
+                        <h5>Web Development Course</h5>
+                        <p>HTML, CSS, Bootstrap, JavaScript,Grafix-Design.</p>
+                        <span>Completed</span>
+                    </div>
+                </div>
+
+                <!-- Other Qualification -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card p-4 text-center h-100">
+                        <h5>Other Qualification</h5>
+                        <p>Problem Solving & Programming</p>
+                        <span>Ongoing</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>Skills</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-6 fade-up">
+                    HTML / CSS
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-primary" style="width:90%"></div>
+                    </div>
+
+                    Bootstrap
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-success" style="width:85%"></div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 fade-up">
+                    JavaScript
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-warning" style="width:70%"></div>
+                    </div>
+
+                    Python
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-info" style="width:75%">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Projects Section</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+
+        <section id="projects" class="py-5 bg-light">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2>Projects</h2>
+                </div>
+
+                <div id="projectsCarousel" class="carousel slide">
+                    <div class="carousel-inner">
+
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-4">
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>HTML & CSS Project</h5>
+                                        <p>Responsive static website</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>Bootstrap Project</h5>
+                                        <p>Modern UI using Bootstrap</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>Tailwind CSS Project</h5>
+                                        <p>Utility-first styling</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <div class="row g-4">
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>HTML & JavaScript</h5>
+                                        <p>Interactive website</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>WordPress Website</h5>
+                                        <p>Theme customization</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>Portfolio Website</h5>
+                                        <p>Personal branding site</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>ForntEnd Developer BD</h5>
+                                        <p>Landing Page</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>BackEnd Developer BD</h5>
+                                        <p>Funtional programme</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="project-card">
+                                        <h5>SEO Marketing</h5>
+                                        <p>Proper Website animation</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+
+        </script>
+
+        <!-- Custom JS -->
+        <script src="js/script.js">
+            document.addEventListener("DOMContentLoaded", function () {
+                const projectCarousel = document.querySelector('#projectsCarousel');
+
+                new bootstrap.Carousel(projectCarousel, {
+                    interval: 5000,
+                    pause: 'hover',
+                    ride: 'carousel'
+                });
+            });
+
+        </script>
+
+    </body>
+
+    </html>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer d-flex gap-4 justify-content-center mt-4 p-4">
+        <div class="footer1">
+            <ul style="list-style: none;" class="list-item-none">
+                <li><a class="text-decoration-none" href="#">HTML</a></li>
+                <li><a class="text-decoration-none" href="#">CSS</a></li>
+                <li><a class="text-decoration-none" href="#">JavaScript</a></li>
+                <li><a class="text-decoration-none" href="#">Bootstrap</a></li>
+                <li><a class="text-decoration-none" href="#">Telwin</a></li>
+            </ul>
+        </div>
+        <div class="footer2">
+            <ul style="list-style: none;" class="list-item-none">
+                <li><a class="text-decoration-none" href="#">HTML</a></li>
+                <li><a class="text-decoration-none" href="#">CSS</a></li>
+                <li><a class="text-decoration-none" href="#">JavaScript</a></li>
+                <li><a class="text-decoration-none" href="#">Bootstrap</a></li>
+                <li><a class="text-decoration-none" href="#">Telwin</a></li>
+            </ul>
+        </div>
+        <div class="footer3">
+            <ul style="list-style: none;" class="list-style- none">
+                <li><a class="text-decoration-none" href="#">ForntEnd Developer</a></li>
+                <li><a class="text-decoration-none" href="#">BackEnd Developer</a></li>
+                <li><a class="text-decoration-none" href="#">Full stack Developer</a></li>
+                <li><a class="text-decoration-none" href="#">SEO Expert</a></li>
+                <li><a class="text-decoration-none" href="#">Grafix-Designer</a></li>
+            </ul>
+        </div>
+        <div class="footer4">
+            <ul style="list-style: none;" class="list-item-none">
+                <li><a class="text-decoration-none" href="#">HTML</a></li>
+                <li><a class="text-decoration-none" href="#">CSS</a></li>
+                <li><a class="text-decoration-none" href="#">JavaScript</a></li>
+                <li><a class="text-decoration-none" href="#">Bootstrap</a></li>
+                <li><a class="text-decoration-none" href="#">Telwin</a></li>
+            </ul>
+        </div>
+        <div style="cursor: pointer;" class="footer-bottom bg-dark text-light mb-5 py-3 gap-3 ">
+            <p>@2025 copyright Tanbirul Islam.The Website is created of publishe my website-design.</p>
+            <p>I want to develop our IT Sector.</p>
+            <ul class="gap-4 mt-2 d-flex justify-content-center text-light"
+                style="list-style: none ;justify-content: space-between;">
+                <li> <i class="fa-brands fa-google"></i></li>
+                <li><i class="fa-brands fa-youtube"></i></li>
+                <li><i class="fa-brands fa-github"></i></li>
+                <li><i class="fa-brands fa-whatsapp"></i></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Navbar background change on scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Fade animation
+        const items = document.querySelectorAll('.fade-up');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.2 });
+
+        items.forEach(item => observer.observe(item));
+    </script>
+    <script>
+        const fadeItems = document.querySelectorAll('.fade-up');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('show');
+                    }, index * 150); // delay between cards
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.2
+        });
+
+        fadeItems.forEach(item => observer.observe(item));
+    </script>
+
+
+</body>
+
+</html>
